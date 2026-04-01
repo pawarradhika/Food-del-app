@@ -41,7 +41,7 @@ font-size: max(4.1vw, 24px);
   background-color: white;
   font-size: max(1.5vw, 16px);
   border-radius: 50px;
-  margin-right: 280px;;
+  margin-right: 280px;
 }
 @media (max-width:1050px){
   .header-contents{
