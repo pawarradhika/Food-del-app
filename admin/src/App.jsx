@@ -21,7 +21,10 @@ return (
       <div className="app-content">
         <Sidebar/>
         <Routes>
+<<<<<<< HEAD
 <Route path='/' element={<Add url={url}/>}/>
+=======
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 <Route path='/add' element={<Add url={url}/>}/>
 <Route path='/list' element={<List url={url}/>}/>
 <Route path='/orders' element={<Orders url={url}/>}/>

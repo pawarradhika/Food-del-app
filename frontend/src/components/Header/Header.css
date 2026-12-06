@@ -1,6 +1,10 @@
 .header{
   height: 34vw;
   margin: 30px auto;
+<<<<<<< HEAD
+=======
+  background-image: url('/header_img.png');
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
@@ -41,6 +45,7 @@ font-size: max(4.1vw, 24px);
   font-size: max(1.5vw, 16px);
   border-radius: 50px;
   margin-right: 280px;
+<<<<<<< HEAD
   cursor: pointer;
 }
 @media (max-width:1050px){
@@ -86,6 +91,26 @@ font-size: max(4.1vw, 24px);
      font-size: 14px;
      margin-right: 0;
    }
+=======
+}
+@media (max-width:1050px){
+  .header-contents{
+    max-width: 45%;
+   }
+  }
+
+ @media (max-width:750px){
+ 
+   .header-contents{
+    max-width: 65%;
+   }
+    .header-contents p{
+    display: none;
+    }
+    .header-contents button{
+      padding: 2vw 4vw; 
+    }
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
  }
 
 

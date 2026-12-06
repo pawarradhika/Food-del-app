@@ -166,6 +166,7 @@
   background-color: #ff7f00;
   color: white;
 }
+<<<<<<< HEAD
 
 @media (max-width: 480px) {
   .food-item {
@@ -175,3 +176,5 @@
     height: 180px;
   }
 }
+=======
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3

@@ -1,12 +1,19 @@
 import foodModel from '../models/FoodModel.js';
 import fs from 'fs';
+<<<<<<< HEAD
+=======
+import multer from "multer";
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 
 
 //add food item
 const addFood = async (req,res) => {
+<<<<<<< HEAD
   if (!req.file) {
     return res.json({success:false,message:"Image is required"});
   }
+=======
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   let image_filename = `${req.file.filename}`;
 
 
@@ -41,10 +48,14 @@ try{
 //remove food item
 const removeFood = async (req,res) =>{
   try{
+<<<<<<< HEAD
      const food = await foodModel.findById(req.body?.id);
      if (!food) {
        return res.json({success:false,message:"Food not found"});
      }
+=======
+     const food = await foodModel.findById(req.body.id);
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 fs.unlink(`uploads/${food.image}`,()=>{})
 
 await foodModel.findByIdAndDelete(req.body.id);

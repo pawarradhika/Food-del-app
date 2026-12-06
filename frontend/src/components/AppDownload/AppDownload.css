@@ -23,6 +23,7 @@
 .app-download-platforms img:hover{
 transform: scale(1.05);
 
+<<<<<<< HEAD
 }
 
 @media (max-width: 600px){
@@ -34,4 +35,6 @@ transform: scale(1.05);
     margin-top: 24px;
     flex-wrap: wrap;
   }
+=======
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 }

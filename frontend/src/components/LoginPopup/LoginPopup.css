@@ -8,7 +8,11 @@
 }
 .login-popup-container{
 place-self: center;
+<<<<<<< HEAD
 width: min(90vw, max(23vw, 330px));
+=======
+width: max(23vw, 330px);
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 color: #808080;
 background-color: white;
 display: flex;

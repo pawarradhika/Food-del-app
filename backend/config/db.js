@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import dns from 'node:dns';
+=======
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 import mongoose from 'mongoose';
 
 export const connectDB = async () => {
@@ -7,6 +10,7 @@ export const connectDB = async () => {
     throw new Error('MONGO_URI is not set in environment variables');
   }
 
+<<<<<<< HEAD
   try {
     await mongoose.connect(uri);
     console.log('Connected to MongoDB');
@@ -20,4 +24,7 @@ export const connectDB = async () => {
     }
     throw error;
   }
+=======
+  await mongoose.connect(uri).then(() => console.log('Connected to MongoDB'));
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 };

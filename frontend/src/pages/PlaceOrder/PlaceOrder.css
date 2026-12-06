@@ -111,6 +111,7 @@
   transform: translateY(0);
 }
 
+<<<<<<< HEAD
 .payment-methods {
   margin-top: 16px;
   display: flex;
@@ -134,6 +135,8 @@
   cursor: pointer;
 }
 
+=======
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 @media (max-width: 768px) {
   .place-order {
     flex-direction: column;
@@ -183,8 +186,12 @@
   }
 
   .multi-fields {
+<<<<<<< HEAD
     flex-direction: column;
     gap: 0;
+=======
+    gap: 8px;
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   }
 
   .cart-total h2 {

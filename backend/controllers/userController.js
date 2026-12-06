@@ -5,11 +5,16 @@ import validator from "validator";
 
 //login user
 const loginUser = async (req,res) => {
+<<<<<<< HEAD
   const {email,password} = req.body || {};
   try{
     if (!email || !password) {
       return res.json({success:false,message:"Email and password are required"});
     }
+=======
+  const {email,password} = req.body;
+  try{
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
     const user = await userModel.findOne({email});
     
     if(!user){
@@ -34,11 +39,16 @@ const createToken = (id) => {
 
 //register user
 const registerUser = async (req,res) => {
+<<<<<<< HEAD
 const {name,password,email} = req.body || {};
 try{
   if (!name || !email || !password) {
     return res.json({success:false,message:"All fields are required"});
   }
+=======
+const {name,password,email} = req.body;
+try{
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   // checking if user already exists
   const exists = await userModel.findOne({email});
   if(exists){

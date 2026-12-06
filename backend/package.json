@@ -5,8 +5,12 @@
   "main": "server.js",
   "type" : "module",
   "scripts": {
+<<<<<<< HEAD
     "start": "node server.js",
     "server": "nodemon server.js"
+=======
+    "server" : "nodemon server.js"
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   },
   "author": "",
   "license": "ISC",

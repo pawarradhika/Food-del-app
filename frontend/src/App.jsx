@@ -22,11 +22,18 @@ const App = () => {
       <Navbar setShowLogin={setShowLogin} />
       <Routes>
         <Route path='/' element ={<Home/>}/>
+<<<<<<< HEAD
          <Route path='/cart' element ={<Cart setShowLogin={setShowLogin}/>}/>
 <Route path='/order' element ={<PlaceOrder/>}/>
 <Route path='/verify' element ={<Verify/>}/>
 <Route path='/myorders' element ={<MyOrders/>}/>
         <Route path='*' element={<Home/>}/>
+=======
+         <Route path='/cart' element ={<Cart/>}/>
+<Route path='/order' element ={<PlaceOrder/>}/>
+<Route path='/verify' element ={<Verify/>}/>
+<Route path='/myorders' element ={<MyOrders/>}/>
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
       </Routes>
     </div>
     <Footer/>

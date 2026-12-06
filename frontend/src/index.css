@@ -7,7 +7,10 @@
 
 body {
  min-height: 100vh;
+<<<<<<< HEAD
  overflow-x: hidden;
+=======
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 }
 
 a{

@@ -50,6 +50,7 @@ cursor: pointer;
 }
 
 @media (max-width: 900px){
+<<<<<<< HEAD
   .footer{
     margin-top: 50px;
     padding: 36px 20px 20px;
@@ -61,6 +62,12 @@ cursor: pointer;
   }
   .footer-content-left, .footer-content-center, .footer-content-right{
     gap: 12px;
+=======
+  .footer-content{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   }
   .footer-copyright{
     text-align: center;

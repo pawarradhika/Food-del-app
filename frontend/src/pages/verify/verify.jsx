@@ -8,6 +8,7 @@ import axios from "axios";
 
 const Verify = () => {
 
+<<<<<<< HEAD
   const [searchParams] = useSearchParams();
   const success = searchParams.get("success");
   const orderId = searchParams.get("orderId");
@@ -38,6 +39,29 @@ const Verify = () => {
     };
     verifyPayment();
   }, [orderId, success, url, token, navigate, setCartItems])
+=======
+  const [searchParams, setSearchParams] = useSearchParams();
+  const success = searchParams.get("success");
+  const orderId = searchParams.get("orderId");
+  const {url,token} = useContext(StoreContext)
+  const navigate = useNavigate();
+
+  const verifyPayment = async () => { 
+    const response = await axios.post(url+"/api/order/verify",{success, orderId},
+      {headers:{token}}
+    );
+    if(response.data.success){
+      navigate("/myorders");
+    }
+    else{
+      navigate("/")
+    }
+  }
+
+  useEffect(() => {
+    verifyPayment();
+  }, [token])
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 
   return (
     <div className="verify">

@@ -1,21 +1,41 @@
 .my-orders{
+<<<<<<< HEAD
   margin: 50px 50px;
+=======
+  margin: 50px 0px;
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 }
 .my-orders .container{
   display: flex;
   flex-direction: column;
+<<<<<<< HEAD
   gap: 20px;
   margin-top: 30px;
+=======
+  gap: 30px;
+  margin-top: 30px;
+  margin-left: 50px ;
+  margin-right: 50px;
+
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 }
 .my-orders-order {
   display: grid;
   grid-template-columns: 0.5fr 2fr 1fr 1fr 2fr 1fr;
   align-items: center;
   gap: 30px;
+<<<<<<< HEAD
   padding: 12px 20px;
   font-size: 14px;
   color: #454545;
   border: 1px solid #454545;
+=======
+  font-size: 14px;
+  color: #454545;
+  border: 1px solid #454545;
+
+
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 }
 .my-orders-order img{
   width: 50px;
@@ -30,6 +50,7 @@
   background-color: #ffe1e1;
   cursor: pointer;
    color: #454545;
+<<<<<<< HEAD
 }
 
 @media (max-width:900px){
@@ -55,6 +76,19 @@
   .my-orders-order{
     grid-template-columns: 1fr 1fr;
     gap: 8px;
+=======
+   margin-right: 10px;
+}
+
+@media (max-width:900px){
+  .my-orders-order{
+    grid-template-columns: 1fr 2fr 1fr;
+    row-gap: 5px;
+    font-size: 12px;
+  }
+  .my-orders-order button{
+    font-size: 10px;
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   }
 }
 

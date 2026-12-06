@@ -1,16 +1,28 @@
+<<<<<<< HEAD
 import { createContext, useCallback, useEffect, useState } from 'react'
 import axios from "axios";
 import { food_list as default_food_list } from '../assets/assets';
+=======
+import { createContext } from 'react'
+import axios from "axios";
+import { useState } from 'react'
+import { useEffect } from 'react'
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 
 export const StoreContext = createContext(null)
 const StoreContextProvider = (props)=>{
 
 const [cartItems, setCartItems] = useState({});
 const url = "http://localhost:4000"
+<<<<<<< HEAD
 const [token, setToken] = useState(() => localStorage.getItem("token") || "");
 const [food_list, setFoodList] = useState(default_food_list);
 const [searchQuery, setSearchQuery] = useState("");
 const [isLoaded, setIsLoaded] = useState(false);
+=======
+const [token, setToken] = useState("");
+const [food_list, setFoodList] = useState([]);
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 
 const addToCart = async (itemId)=>{
   if (!cartItems?.[itemId]){
@@ -20,17 +32,22 @@ setCartItems(prev=>({...prev, [itemId]:1}))
 setCartItems(prev=>({...prev, [itemId]:prev[itemId]+1}))
   }
   if (token){
+<<<<<<< HEAD
     try {
       await axios.post(url+"/api/cart/add",{itemId},{headers:{token}})
     } catch (error) {
       console.error("Failed to add to cart:", error);
     }
+=======
+    await axios.post(url+"/api/cart/add",{itemId},{headers:{token}})
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   }
 }
 
 const removeFromCart = async (itemId)=>{
 setCartItems(prev=>({
   ...prev,
+<<<<<<< HEAD
   [itemId]: Math.max((prev?.[itemId] || 0) - 1, 0)
 }))
 if(token){
@@ -42,18 +59,33 @@ if(token){
 }
 }
 const getTotalCartAmount = useCallback(()=>{
+=======
+  [itemId]:prev[itemId]-1
+}))
+if(token){
+  await axios.post(url+"/api/cart/remove",{itemId},{headers:{token}})
+}
+}
+const getTotalCartAmount = ()=>{
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   let totalAmount = 0;
   for (const item in cartItems)
     {
     if (cartItems[item] >0) {
+<<<<<<< HEAD
        let itemInfo = food_list?.find((product)=>product._id === item);
        if (itemInfo) {
          totalAmount += itemInfo.price * cartItems[item];
        }
+=======
+       let itemInfo = food_list.find((product)=>product._id === item);
+    totalAmount += itemInfo.price * cartItems[item];
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
   }
     }
    return totalAmount;
  
+<<<<<<< HEAD
 }, [cartItems, food_list])
 const fetchFoodList = async () => {
   try {
@@ -76,6 +108,18 @@ const loadCartData = useCallback(async (authToken)=>{
     console.error("Failed to load cart data:", error);
   }
 }, [url])
+=======
+}
+const fetchFoodList = async () => {
+  const response = await axios.get(url+"/api/food/list");
+  setFoodList(response.data.data)
+}
+
+const loadCartData = async (token)=>{
+  const response = await axios.post(url+"/api/cart/get",{}, {headers:{token}});
+  setCartItems(response.data.cartData);
+}
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 
 useEffect(()=>{
   async function loadData() {
@@ -87,6 +131,7 @@ useEffect(()=>{
       setToken(storedToken);
       await loadCartData(storedToken);
     }
+<<<<<<< HEAD
     setIsLoaded(true);
   }
   loadData();
@@ -110,6 +155,17 @@ getImageSrc,
 searchQuery,
 setSearchQuery,
 isLoaded,
+=======
+  }
+  loadData();
+},[])
+const contextValue ={
+food_list,
+cartItems,
+addToCart,
+removeFromCart,
+getTotalCartAmount,
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 url,
 token,
 setToken

@@ -1,15 +1,27 @@
 import React,{useContext} from 'react'
 import './FoodItem.css'
 import { assets } from '../../assets/assets'
+<<<<<<< HEAD
+=======
+import { useState } from 'react'
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 import { StoreContext } from '../../context/StoreContext'
 const FoodItem = ({id,name,price,description,image}) => {
 
   
+<<<<<<< HEAD
   const {cartItems, addToCart, removeFromCart, getImageSrc} = useContext(StoreContext);
   return (
     <div className='food-item'>
       <div className='food-item-img-container'>
         <img className='food-item-image' src={getImageSrc(image)} alt={name}/>
+=======
+  const {cartItems, addToCart, removeFromCart,url} = useContext(StoreContext);
+  return (
+    <div className='food-item'>
+      <div className='food-item-img-container'>
+        <img className='food-item-image' src={url+"/images/"+image} alt=""/>
+>>>>>>> 56275ee57c5dbd5094b58256d7d8528dc74db1f3
 { !cartItems?.[id]
 ?<img className='add' onClick={()=>addToCart(id)} src={assets.add_icon_white} alt=""/>
         :<div className='item-item-counter'>
